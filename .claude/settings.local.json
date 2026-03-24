@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -command \"\\(Get-Item c:/Users/Aliceykr/Desktop/SCAFF/word.exe\\).VersionInfo | Format-List *\")",
+      "Bash(find c:/Users/Aliceykr/Desktop -maxdepth 2 -name *.pro -o -name CMakeLists.txt)",
+      "Bash(powershell -command \"& { $bytes = [System.IO.File]::ReadAllBytes\\(''C:\\\\Users\\\\Aliceykr\\\\Desktop\\\\SCAFF\\\\word.exe''\\); $text = [System.Text.Encoding]::ASCII.GetString\\($bytes\\); $matches = [regex]::Matches\\($text, ''[\\\\x20-\\\\x7E]{6,}''\\); $matches | ForEach-Object { $_Value } | Select-String -Pattern ''\\(Qt|window|dialog|Widget|Scaffold|Word|font|color|layout\\)'' | Select-Object -First 50 }\")"
+    ]
+  }
+}
