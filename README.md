@@ -2,7 +2,7 @@
 
 ## 项目简介
 
-**SCAFF** 是一款基于 SCAFF 框架的提示词（Prompt）简易生成器，采用 **Qt6** 构建的 Windows 桌面应用程序。帮助用户快速生成、编辑和管理 AI 提示词，提升提示词工程效率。
+**SCAFF** 是一款基于 SCAFF 框架的提示词（Prompt）简易生成器，采用了 **Qt6** 构建的 Windows 桌面应用程序。帮助用户快速生成、编辑和管理 AI 提示词，提升提示词工程效率。
 
 ## 运行环境
 
@@ -65,3 +65,5 @@ SCAFF/
 | 图形后端 | OpenGL / Direct3D（软件渲染备用） |
 | 网络支持 | Qt6Network + TLS/SSL |
 | 图片格式 | GIF、ICO、JPEG、SVG |
+
+
